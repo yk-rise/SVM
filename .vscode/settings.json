@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "tests": "c",
+        "cstdlib": "c",
+        "current.h": "c",
+        "stdio.h": "c",
+        "assert.h": "c",
+        "config.h": "c",
+        "svm.h": "c"
+    }
+}
